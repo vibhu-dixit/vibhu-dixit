@@ -25,7 +25,10 @@
 
 ┌─── [ EXPERIENCE ] ───────────────────────────────────────────────────────────┐
 │                                                                              │
-│  > Software Engineer (AI) Intern @ Privv                 (Jan 2026–May 2026) │
+│  > Founding Engineer @ Casuro                                                |
+│    └─ Agents and Humans benchmarking using hyperrealistic simulations.       |
+|                                                                              |
+|  > Software Engineer (AI) Intern @ Privv                 (Jan 2026–May 2026) │
 │    └─ AWS Textract invoice pipeline & agentic custom reporting.              │
 │                                                                              │
 │  > Data Engineer Intern @ Alcon                          (Feb 2024–Aug 2024) │
